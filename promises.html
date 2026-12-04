@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const promise=new Promise((resolve,reject)=>{
+
+
+    setTimeout(()=>{
+        const error=false;
+        if(error){
+            reject('Error occurred');
+        }else{
+            resolve('Success');
+        }
+    },2000      );
+});
+
+promise.then((message)=>{
+    console.log('     '+message);
+    });
+    promise.catch((error)=>{
+        console.log('     '+error);
+    });
+
+    console.log(promise);
+    </script>
+</body>
+</html>
