@@ -143,7 +143,7 @@ return response.json();
   })
 // parse the JSON body
 // use the data
-  .catch((err) => console.log("Failed:", err.message));
+  .catch((err) => console.log("Failed:", err.message)); 
 
 
   // Program: load users and todos in parallel
@@ -231,5 +231,35 @@ async function fetchPostsAndUsers() {
 }
 
 fetchPostsAndUsers();
+//=> sign ming is arrow fuction 
+
+//if-else statement
+const age = 20;
+
+if (age >= 18) {
+    console.log("You are an adult.");
+} else {
+    console.log("You are not an adult.");
+}
+console.log("End of program.");
+
+// else statement
+if (age < 0) {
+    console.log("Invalid age.");
+} else if (age < 18) {
+    console.log("You are a minor.");
+} else {
+    console.log("You are an adult.");
+}
 
 
+let student = {
+    name: "sanket sir",
+    age: 30,
+    grade: "A",
+    isGraduated: true
+}
+console.log(student.name); // sanket sir
+console.log(student.age);
+console.log(student.grade);
+console.log(student.isGraduated);
